@@ -30,11 +30,12 @@ Cuando llega correo nuevo suena un aviso, aparece una notificación y la pestañ
 
 ![Correo abierto](images/usuario-leer-correo.png)
 
-- **Abrir**: clic en el mensaje. En **Vista** elige dónde leerlo (derecha, abajo, ventana aparte), el modo **conversaciones** (agrupa el hilo), la densidad y las líneas de vista previa.
+- **Abrir**: clic en el mensaje. En **Vista** elige dónde leerlo (derecha, abajo, ventana aparte), el modo **conversaciones** (agrupa el hilo), la densidad y las líneas de vista previa. La lista llega en **orden de llegada** y sin agrupar; el botón de la cinta muestra el modo actual («Mensajes» o «Conversaciones»).
+- **Pantallas pequeñas**: al desplazar un correo largo, la cabecera (remitente, destinatarios, botones) se pliega y queda solo el asunto con el remitente y la fecha; el botón con la flecha junto al asunto la despliega o la pliega cuando quieras. Al volver arriba se despliega sola.
 - Bajo el remitente: **Descargar .eml**, **Ver origen del mensaje** (lo que pide Tecnología ante un correo sospechoso) e **Imprimir**. El signo **+** junto a una dirección la agrega a sus contactos. Las imágenes remotas vienen bloqueadas por seguridad; **Cargar imágenes** las muestra.
 - Abajo: **Responder** (`R`), **Responder a todos**, **Reenviar** (`F`), **Respuesta IA** (tres borradores de respuesta) y **Resumir** (resumen del mensaje o del hilo). La IA corre en los servidores de la organización.
 - **Bandeja priorizada**: en «Prioritarios» están todos, con los importantes arriba; en «Otros», los de menor prioridad. El **escudo** de la lista analiza la carpeta o el mensaje y mueve a Correo no deseado lo que confirme como spam.
-- **Organizar**: seleccione uno o varios (casillas, `Ctrl`, `Shift`) y use Mover, Archivar (`E`), Eliminar (`Supr`), Leído, Marcar con bandera, **Chincheta** (fijar arriba), **Clasificar** (categorías de color) o **Posponer**. También puede arrastrar mensajes a una carpeta.
+- **Organizar**: seleccione uno o varios (casillas, `Ctrl`, `Shift`) y use Mover, Archivar (`E`), Eliminar (`Supr`), Leído, Marcar con bandera, **Chincheta** (fijar arriba), **Clasificar** (categorías de color) o **Posponer**. También puede arrastrar mensajes a una carpeta. Mover y eliminar son inmediatos: el correo desaparece de la lista al instante y, si algo fallara en el servidor, vuelve a aparecer con un aviso.
 - **Posponer** oculta el correo y lo devuelve a la bandeja: en 1 hora, en 4 horas, mañana a las 9:00, el próximo lunes, la próxima semana o en fecha y hora personalizada. Los pospuestos quedan en la carpeta **Pospuestos**.
 
 ![Posponer](images/usuario-posponer.png)
@@ -49,20 +50,27 @@ Cuando llega correo nuevo suena un aviso, aparece una notificación y la pestañ
 
 ![Búsqueda](images/usuario-busqueda.png)
 
-Escriba en la barra superior (o pulse `/`). Al escribir un operador se convierte en una etiqueta azul que puede quitar con su equis. Se puede escribir en inglés o en español:
+Escriba en la barra superior (o pulse `/`) y pulse Intro. Con tres letras basta; la búsqueda no se lanza letra a letra sino cuando deja de escribir.
+
+- **Dónde busca**: junto a la lupa hay un interruptor **«Todas las carpetas» / «Esta carpeta»**. Por omisión busca en **todo su correo**: entrada, enviados, borradores, papelera, no deseado y carpetas propias. El encabezado lo indica («Buscando «x» en todo el correo») y, al borrar la búsqueda, vuelve a la carpeta en la que estaba.
+- **Mientras busca** verá «Buscando… un momento, por favor». En un buzón muy grande la primera búsqueda puede tardar unos segundos; las siguientes son inmediatas.
+- **Si no hay resultados**, el webmail le saluda por su nombre, le dice qué buscó y dónde, y le sugiere cómo afinar (ampliar a todas las carpetas, usar operadores, buscar por adjunto o dentro del texto).
+
+Al escribir un operador se convierte en una etiqueta azul que puede quitar con su equis. Se puede escribir en inglés o en español:
 
 | Para buscar… | Escriba |
 |---|---|
 | Por remitente / destinatario | `de:ana` · `para:contabilidad` |
 | En el asunto / en el contenido | `asunto:factura` · `contenido:contrato` |
 | Solo con adjuntos | `tiene:adjunto` |
-| Por fecha | `despues:2026-08-01`, `antes:2026-09-01`, o `hoy`, `ayer`, `semana`, `mes` |
+| **Por nombre o tipo de archivo adjunto** | `adjunto:factura` (parte del nombre) · `adjunto:.pdf`, `adjunto:.zip`, `adjunto:.xlsx` (extensión) |
+| Por fecha | `despues:2026-08-01`, `antes:2026-09-01`, `entre:2026-01-01,2026-03-31`, o `hoy`, `ayer`, `semana`, `mes` |
 | No leídos / marcados | `es:noleido` · `es:marcado` |
 | Por tamaño | `mayor:5M` · `menor:500K` |
 | Por dominio del remitente | `de-dominio:gob.ec` |
 | Frase exacta | `"orden de compra"` |
 
-Por omisión se busca en las cabeceras, que es instantáneo. La casilla **buscar en el contenido** entra en el texto de los mensajes y tarda más. El icono de embudo abre la **búsqueda avanzada** guiada.
+Los operadores se combinan: `de:hotel adjunto:.pdf semana`. Por omisión se busca en las cabeceras, que es instantáneo. La casilla **buscar en el contenido** entra en el texto de los mensajes y tarda un poco más. El icono de embudo abre la **búsqueda avanzada** guiada, que incluye el campo **Archivo adjunto**.
 
 ## 5. Redactar y enviar
 
@@ -70,14 +78,19 @@ Por omisión se busca en las cabeceras, que es instantáneo. La casilla **buscar
 
 - **Nuevo correo** (`N`). Puede tener varias ventanas abiertas, minimizarlas y restaurarlas. Los borradores se guardan solos.
 - **De**: aparece si usted atiende más de una cuenta; elija desde cuál sale el correo (ver sección 9).
-- **Para / CC / CCO** con autocompletado desde sus contactos y el directorio de la organización. El sistema no deja enviar a una dirección mal escrita.
+- **Para / CC / CCO** con autocompletado desde sus contactos y el directorio de la organización. El sistema no deja enviar a una dirección mal escrita. Cada destinatario queda en un «cuadrito»:
+  - Al pasar el ratón se ve su **nombre y su correo**.
+  - **Clic derecho**: copiar la dirección, ver o editar en Contactos, agregar a Contactos, mover a Para/CC/CCO o quitar.
+  - **Arrastre** los cuadritos entre Para, CC y CCO, o dentro del mismo campo para cambiar el orden. Si son muchos, se acomodan en varias líneas.
 - Cinta del redactor: **Mensaje** (fuente, negrita, color, estilos, adjuntar, vincular, firma, imágenes, emoji, tabla, aplicaciones, dictar, importancia, cambiar a texto sin formato, imprimir, guardar borrador, descargar), **Insertar**, **Aplicar formato**, **Opciones**.
-- **Adjuntos**: botón Adjuntar o arrastre los archivos; hasta 25 MB por correo. Los archivos grandes se envían como enlace del **Almacén**, y puede adjuntar archivos que ya estén en el Almacén.
+- **Adjuntos**: botón Adjuntar o arrastre los archivos; hasta 25 MB por correo. Los archivos grandes se envían como enlace del **Almacén**, y puede adjuntar archivos que ya estén en el Almacén. Los **borradores conservan sus adjuntos**: puede cerrar y seguir después desde Borradores.
+- **Archivos no permitidos**: por seguridad no se aceptan ejecutables, scripts ni archivos de sistema (`.exe`, `.bat`, `.cmd`, `.js`, `.vbs`, `.ps1`, `.msi`, `.jar`, `.lnk`, `.iso`, `.dat`, entre otros). Si de verdad hay que enviar uno, comprímalo en `.zip` con contraseña.
 - **Firma** automática (se configura en Configuración → Firmas).
 - **Cifrar**: junto a Enviar. El destinatario abre el contenido en una página segura con un código que recibe por correo (válido 10 minutos, 5 intentos); el mensaje caduca a los 7 días. En modo cifrado solo cuentan los destinatarios de «Para» y no hay «deshacer envío».
 - **Programar envío**: elija fecha y hora y el correo sale solo.
-- **Deshacer envío**: tras pulsar Enviar hay unos segundos para cancelarlo.
-- **Dictar**: hable con normalidad en español; al detener, el texto se inserta. Se procesa en los servidores de la organización.
+- **Deshacer envío**: tras pulsar Enviar hay unos segundos para cancelarlo. Un doble clic en Enviar no manda el correo dos veces.
+- **Firma con imágenes**: los logos de la firma viajan dentro del texto; ni usted ni el destinatario los verán como archivos para descargar.
+- **Dictar**: pulse el micrófono y hable con normalidad en español; el texto aparece **mientras habla** y se procesa en los servidores de la organización (el audio no sale de Maquita). Pulse de nuevo para terminar. Si el servidor de dictado no responde, el webmail pasa solo al dictado del navegador (Chrome o Edge) y sigue escribiendo.
 - **Asistente de IA**: sugiere asunto, autocompleta y **mejora la redacción** en cuatro niveles (ortografía, claridad, tono institucional, pulido ejecutivo).
 - **Datos sensibles**: si el correo lleva cédulas, RUC, tarjetas o cuentas bancarias, el sistema avisa o lo bloquea según la política; cuando está permitido continuar, pide un motivo.
 
@@ -194,3 +207,6 @@ El webmail guarda en el navegador el correo reciente (30 días por omisión, con
 - **Se me olvidó la contraseña.** Tecnología le entrega una temporal y el sistema le pedirá crear la suya al entrar.
 - **Perdí el teléfono con la verificación en dos pasos.** Use un código de respaldo; si no los tiene, Tecnología puede desactivarla para que la vuelva a configurar.
 - **Aparecen errores 429 y la lista no carga más.** Cierre otras pestañas del webmail, espere un minuto y recargue con `Ctrl+F5`.
+- **La búsqueda «no encuentra» un correo.** Compruebe que el interruptor esté en «Todas las carpetas» y pruebe con menos letras o con `adjunto:` si busca un archivo.
+- **Al reabrir un borrador la firma quedó abajo o el correo se ve raro.** Recargue el webmail (`Ctrl+F5`): las versiones actuales muestran la cita fuera del editor y la firma en su sitio.
+- **No veo la barra de búsqueda.** Recargue con `Ctrl+F5`; si sigue sin verse, pruebe en una ventana de incógnito (alguna extensión del navegador puede ocultarla).

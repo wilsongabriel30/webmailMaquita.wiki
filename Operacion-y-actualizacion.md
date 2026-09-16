@@ -43,3 +43,12 @@ nginx limita la API a 3000 peticiones/min por equipo (ráfaga 200). El webmail e
 - Tres pantallas del panel no usan el backend del panel: **Accesos externos** y **Cuentas sin clave válida** llaman a `/api/admin/*` del webmail; **Protección de salida** llama al helper `/usr/local/sbin/maquita-outbound`.
 - El panel corre como el usuario `maquita-admin` y ejecuta `systemctl`, `doveadm`, `postconf`, `postqueue`, `postsuper`, `fail2ban-client`, `nginx` y `sendmail` a través de `sudo -n /usr/local/sbin/maquita-sudo`.
 - El webmail incluye además un panel de administración embebido (`frontend/src/components/admin/`), distinto del panel del puerto 8443.
+
+
+## Búsqueda de texto completo (FTS Xapian) y buzón virtual «Todo el correo» (16/09/2026)
+
+- **Buzón virtual** `Virtual.Todo` (`dovecot-config/96-virtual.conf` del repo → `/etc/dovecot/conf.d/`, más `/etc/dovecot/virtual/Todo/dovecot-virtual` con `*`, `-Virtual.*`, `all`): reúne todas las carpetas de la persona sin listarse. El webmail lo usa cuando la barra está en «Todas las carpetas». Requiere `mailbox_list_index = no` en ese espacio de nombres (su `mail_path` está en `/etc`, de solo lectura).
+- **FTS Xapian** (`/etc/dovecot/conf.d/97-fts-xapian.conf`, paquete `dovecot-fts-xapian`): sin índice, buscar por remitente o asunto en un buzón de 120 000 mensajes tarda 39 s; con índice, milisegundos. `fts_autoindex = yes` indexa cada correo nuevo o importado; `fts_search_add_missing = body-search-only`; `service indexer-worker { process_limit = 2 }`. En Dovecot 2.4 no existen `fts_enforced` ni `process_limit = 0`.
+- **Indexación inicial** solo de noche: `/usr/local/sbin/fts-indexar-todos.sh` (un buzón a la vez, `nice`/`ionice`, `doveadm fts rescan` + `doveadm index`), controlado por `/usr/local/sbin/fts-indexar-control.sh iniciar|parar|estado` y `/etc/cron.d/fts-indexar-noche` (19:00 → 06:30). Pasada semanal `doveadm index -A '*'` (domingos 02:00) y compactación diaria `doveadm fts optimize -A` (03:15). **Nunca indexar en horario laboral**: con dos trabajadores la carga subió a 15 y el Almacén respondió 504.
+- **Al migrar un buzón** (por ejemplo desde Zimbra): `doveadm index -u <cuenta> '*'` antes de entregarlo, para que la primera búsqueda ya sea instantánea.
+- **Dictado por voz**: modo `whisperlive` en :8443 → Dictado; nginx publica `/whisperlive/` (con sesión) hacia WhisperLive en la VM de IA (puerto 9090, Tesla P40, modelo `small`).
