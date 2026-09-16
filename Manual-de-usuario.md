@@ -31,6 +31,7 @@ Cuando llega correo nuevo suena un aviso, aparece una notificación y la pestañ
 ![Correo abierto](images/usuario-leer-correo.png)
 
 - **Abrir**: clic en el mensaje. En **Vista** elige dónde leerlo (derecha, abajo, ventana aparte), el modo **conversaciones** (agrupa el hilo), la densidad y las líneas de vista previa. La lista llega en **orden de llegada** y sin agrupar; el botón de la cinta muestra el modo actual («Mensajes» o «Conversaciones»).
+- **Tamaño de la interfaz**: en laptops de 1366×768 el webmail arranca al 90 % para que quepa más en pantalla. En **Vista → Zoom** se cambia (80, 90, 100 o 110 %) y la elección se recuerda en ese navegador.
 - **Pantallas pequeñas**: al desplazar un correo largo, la cabecera (remitente, destinatarios, botones) se pliega y queda solo el asunto con el remitente y la fecha; el botón con la flecha junto al asunto la despliega o la pliega cuando quieras. Al volver arriba se despliega sola.
 - Bajo el remitente: **Descargar .eml**, **Ver origen del mensaje** (lo que pide Tecnología ante un correo sospechoso) e **Imprimir**. El signo **+** junto a una dirección la agrega a sus contactos. Las imágenes remotas vienen bloqueadas por seguridad; **Cargar imágenes** las muestra.
 - Abajo: **Responder** (`R`), **Responder a todos**, **Reenviar** (`F`), **Respuesta IA** (tres borradores de respuesta) y **Resumir** (resumen del mensaje o del hilo). La IA corre en los servidores de la organización.
