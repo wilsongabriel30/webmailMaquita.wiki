@@ -72,3 +72,5 @@ Por omisión se busca en cabeceras (rápido); la casilla **buscar en el contenid
 - **Archivos (Almacén)**: nube integrada con vista previa y edición Office en línea (OnlyOffice); «Correos grandes» para liberar espacio.
 - **Chat** flotante, si está habilitado en el panel.
 - Funciona **sin conexión**: guarda el correo reciente en el navegador y encola los envíos.
+
+> Para las personas usuarias existe la guía completa [Manual de usuario del webmail](Manual-de-usuario).

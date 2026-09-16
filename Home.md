@@ -33,8 +33,11 @@ Tras 5 intentos fallidos el panel bloquea la cuenta 15 minutos. Cada acción de 
 6. [Seguridad](Seguridad) — políticas, segundo factor, protección de salida, cuarentena, filtro, Fail2ban
 7. [Flujo de correo y diagnóstico](Flujo-de-correo-y-diagnostico) — rastreo, colas, rebotados, DNS, recuperación
 8. [El webmail visto por la persona usuaria](Webmail)
-9. [Consola `maquita-mailadm`](Consola-maquita-mailadm)
-10. [Operación y actualización](Operacion-y-actualizacion)
+9. [Manual de usuario del webmail](Manual-de-usuario) — para entregar a las personas usuarias
+10. [Consola `maquita-mailadm`](Consola-maquita-mailadm)
+11. [Operación y actualización](Operacion-y-actualizacion)
+
+Las capturas usan cuentas de prueba y datos de ejemplo (`ejemplo.com`, «Persona N»); no muestran direcciones reales.
 
 ## Documentos del repositorio
 
