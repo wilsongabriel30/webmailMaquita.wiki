@@ -125,7 +125,7 @@ Rueda dentada arriba a la derecha (o avatar → Configuración).
 
 - **Verificación en dos pasos**: Configuración → Seguridad → escriba su contraseña, escanee el QR con Google Authenticator o Microsoft Authenticator, escriba el código de 6 dígitos y **guarde los códigos de respaldo**. Desde entonces, al entrar se pide el código. La organización puede hacerla obligatoria a partir de una fecha.
 - **Sesiones abiertas**: vea desde qué dispositivos está conectado y cierre una sesión o todas.
-- **Contraseñas de aplicación**: para Outlook, iPhone, Android o cualquier programa de correo. Cree una por dispositivo; se muestra **una sola vez** (cópiela en ese momento) y se puede escribir con o sin guiones. Desde fuera del servidor, los programas de correo solo aceptan estas contraseñas, nunca la de entrada al webmail.
+- **Contraseñas de aplicación**: para Outlook, iPhone, Android o cualquier programa de correo. Cree una por dispositivo; se muestra **una sola vez** (cópiela en ese momento) y se puede escribir con o sin guiones. Los programas de correo aceptan su contraseña habitual; la de aplicación es opcional y recomendable, porque se puede revocar sin cambiar la principal si pierde el dispositivo.
 - Consejos: nunca comparta su contraseña; ante un correo sospechoso use **Informar**; si recibe algo «de la dirección» desde un gmail, es suplantación y el sistema lo marca.
 
 ## 8. El correo en el celular y en Outlook
@@ -134,7 +134,7 @@ Rueda dentada arriba a la derecha (o avatar → Configuración).
 
 Configuración → **Configurar mi correo**.
 - **iPhone / iPad**: pulse **Descargar perfil para iPhone**, ábralo en Safari e instálelo. iOS dirá «perfil sin firmar»: es normal, es de su propia organización.
-- **Outlook (clásico y nuevo), Android, Thunderbird**: agregue una cuenta de tipo **IMAP** con su correo completo como usuario y una **contraseña de aplicación**; el programa encuentra el servidor solo. Si pide los datos: servidor entrante IMAP puerto 993 (SSL), servidor saliente SMTP puerto 465 (SSL) o 587 (STARTTLS), el mismo nombre de servidor que usa en el navegador.
+- **Outlook (clásico y nuevo), Android, Thunderbird**: agregue una cuenta de tipo **IMAP** con su correo completo como usuario y su contraseña habitual (o una **contraseña de aplicación**, sección 7); el programa encuentra el servidor solo. Si pide los datos: servidor entrante IMAP puerto 993 (SSL), servidor saliente SMTP puerto 465 (SSL) o 587 (STARTTLS), el mismo nombre de servidor que usa en el navegador.
 - Guía paso a paso con capturas: `Manual-Usuario-Correo-Outlook-y-Movil.pdf` (documentación interna).
 
 ## 9. Trabajar con varias cuentas
@@ -204,7 +204,7 @@ El webmail guarda en el navegador el correo reciente (30 días por omisión, con
 
 - **No veo un correo que me dijeron que enviaron.** Revise Correo no deseado y la pestaña «Otros». Si no está, Tecnología puede rastrearlo en el servidor.
 - **Me llegan copias de correos de otra cuenta.** Es un reenvío configurado en esa cuenta; Tecnología lo quita desde el panel.
-- **Outlook o el celular no aceptan mi contraseña.** Necesitan una **contraseña de aplicación** (sección 7), no la del webmail.
+- **Outlook o el celular no aceptan mi contraseña.** Compruebe que el usuario es el correo completo y que la contraseña es la misma con la que entra al webmail. Si tiene verificación en dos pasos y el programa sigue sin entrar, cree una **contraseña de aplicación** (sección 7).
 - **Se me olvidó la contraseña.** Tecnología le entrega una temporal y el sistema le pedirá crear la suya al entrar.
 - **Perdí el teléfono con la verificación en dos pasos.** Use un código de respaldo; si no los tiene, Tecnología puede desactivarla para que la vuelva a configurar.
 - **Aparecen errores 429 y la lista no carga más.** Cierre otras pestañas del webmail, espere un minuto y recargue con `Ctrl+F5`.
