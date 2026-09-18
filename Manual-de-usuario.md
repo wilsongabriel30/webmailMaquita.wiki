@@ -137,6 +137,23 @@ Configuración → **Configurar mi correo**.
 - **Outlook (clásico y nuevo), Android, Thunderbird**: agregue una cuenta de tipo **IMAP** con su correo completo como usuario y su contraseña habitual (o una **contraseña de aplicación**, sección 7); el programa encuentra el servidor solo. Si pide los datos: servidor entrante IMAP puerto 993 (SSL), servidor saliente SMTP puerto 465 (SSL) o 587 (STARTTLS), el mismo nombre de servidor que usa en el navegador.
 - Guía paso a paso con capturas: `Manual-Usuario-Correo-Outlook-y-Movil.pdf` (documentación interna).
 
+### Instalar la aplicación de Android desde el correo web
+
+![Descargar la app para Android](images/usuario-descargar-app-android.png)
+
+Hay una aplicación oficial para Android. Se descarga desde el mismo correo web, con la sesión iniciada:
+
+1. Abra el correo en el **navegador del teléfono Android** e inicie sesión.
+2. Toque su **inicial o avatar, arriba a la derecha**, y elija **Descargar app para Android**. También está en **Configuración → Configurar mi correo**, en la tarjeta **App para Android**.
+3. El navegador descarga el archivo de instalación. Ábralo.
+4. La primera vez, Android pedirá **permitir instalar aplicaciones de esta fuente**: acéptelo. Es normal, la aplicación es de su propia organización.
+5. Instale y abra. Se entra con su correo completo y la misma contraseña del webmail.
+
+Notas:
+- La opción de descarga solo aparece con la sesión iniciada, y no se muestra si ya está dentro de la aplicación.
+- Desde entonces la aplicación **se actualiza sola** cuando se publica una versión nueva; no hay que volver a descargarla.
+- Debe hacerse **desde el teléfono**, no desde la computadora, porque el archivo se instala en Android.
+
 ## 9. Trabajar con varias cuentas
 
 ![Cambio de cuenta](images/webmail-cuenta-cambiada.png)
